@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-multi-repo-git",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -19,7 +19,7 @@
   },
   "bb": {
     "name": "Atrium — MonoRepo Projects",
-    "description": "Group related projects into native workspaces, page thread families, and scroll through recent chats with global title/project search. Includes repository-local Source Control.",
+    "description": "Bring several Git repositories into one BB workspace and choose where to chat and review changes.",
     "branding": {
       "icon": "FolderGit"
     },
